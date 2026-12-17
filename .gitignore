@@ -1,0 +1,5 @@
+# Local logs / test artifacts
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini

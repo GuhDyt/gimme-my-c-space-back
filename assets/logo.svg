@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64" role="img" aria-label="Gimme My C: Space Back">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2B2F35"/>
+      <stop offset="0.55" stop-color="#141619"/>
+      <stop offset="1" stop-color="#070809"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7F7F8"/>
+      <stop offset="1" stop-color="#989CA3"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F1F2F3"/>
+      <stop offset="1" stop-color="#C4C7CC"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#tile)"/>
+  <rect x="0.8" y="0.8" width="62.4" height="62.4" rx="14.3" fill="none" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1.2"/>
+  <path d="M 38.9 22.1 A 14 14 0 1 0 38.9 41.9" fill="none" stroke="url(#ring)" stroke-width="7.5" stroke-linecap="round"/>
+  <path d="M 50.5 41.5 L 50.5 23.5 M 45.9 28.1 L 50.5 23.5 L 55.1 28.1" fill="none" stroke="url(#arrow)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
